@@ -18,7 +18,7 @@ For very large text, the NSV approach would take a while to initially load. Alth
 - Reduce external bugs
 - Prioritize relevance and avoid external discontinuations
 
-### Why Dependency Injection?
+### Why use Dependency Injection?
 - Abstraction and delegation
 - Cleaner code
 - Makes everything easier
