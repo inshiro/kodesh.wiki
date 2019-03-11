@@ -1,6 +1,9 @@
 ### Why Kotlin?
 Because using it is more fun and time efficient.
 
+### Why use fragments?
+Because they are supported, maintained, and recommended officially by Google. They're modular pieces of code you could insert anywhere without worry. The single activity and multi-fragment architecture works well together, in my opinion, much better than multi-activity or single activity and custom views approach.
+
 ### Why not use the [Navigation](https://developer.android.com/topic/libraries/architecture/navigation) library?
 I did. But it currently doesn't retain fragments and I wanted more flexibility for mine. It's also still in alpha and moderately unstable. So I went ahead and made my own that handles everything much more easier and more reliably.
 
