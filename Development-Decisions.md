@@ -25,4 +25,4 @@ For very large text, the NSV approach would take a while to initially load. Alth
 - It sounds cool and using it makes you feel like a boss
 
 ### Why not use RxJava?
-See: Why be frugal with libraries
+See [Why be frugal with libraries](https://github.com/inshiro/Kodesh/wiki/Development-Decisions#why-be-frugal-with-libraries)
