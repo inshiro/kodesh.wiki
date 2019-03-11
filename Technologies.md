@@ -1,0 +1,16 @@
+### Technologies Used
+- Kotlin
+- [Kotlin Coroutines](https://github.com/Kotlin/kotlinx.coroutines)
+- [Architecture components](https://developer.android.com/topic/libraries/architecture)
+	- MVVM
+	- [Room](https://developer.android.com/topic/libraries/architecture/room)
+	- [Paging](https://developer.android.com/topic/libraries/architecture/paging)
+	- [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
+	- [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)
+- [Katana](https://github.com/rewe-digital/katana)
+- Knavigator
+- [TouchImageView](https://github.com/MikeOrtiz/TouchImageView)
+- **Notable technologies:**
+	- `ViewPager2` (My take on it)
+	- `BottomSheetBehavior` with `AppBarLayout` hide behavior
+	- `RecyclerView` smooth scrollbars with varying item heights
