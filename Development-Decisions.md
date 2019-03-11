@@ -1,5 +1,5 @@
 ### Why Kotlin?
-Beause using it is more fun and time efficient.
+Because using it is more fun and time efficient.
 
 ### Why not use the [Navigation](https://developer.android.com/topic/libraries/architecture/navigation) library?
 I did. But it currently doesn't retain fragments and I wanted more flexibility for mine. It's also still in alpha and moderately unstable. So I went ahead and made my own that handles everything much more easier and more reliably.
