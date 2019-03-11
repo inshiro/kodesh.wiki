@@ -1,5 +1,5 @@
 ### Why Kotlin?
-Because using it is more fun and time efficient.
+It runs natively on Android and using it is more fun and time efficient.
 
 ### Why use Fragments?
 Because they are supported, maintained, and recommended officially by Google. They're modular pieces of code you could insert or remove anywhere. The single activity and multi-fragment architecture works well together, in my opinion, much better than multi-activity or single activity and custom views approach.
