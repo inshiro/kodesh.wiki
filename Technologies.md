@@ -8,7 +8,7 @@
 	- [ViewModel](https://developer.android.com/topic/libraries/architecture/viewmodel)
 	- [LiveData](https://developer.android.com/topic/libraries/architecture/livedata)
 - [Katana](https://github.com/rewe-digital/katana)
-- Knavigator
+- [Skate](https://github.com/inshiro/skate)
 - [TouchImageView](https://github.com/MikeOrtiz/TouchImageView)
 - **Notable technologies:**
 	- `ViewPager2` (My take on it)
